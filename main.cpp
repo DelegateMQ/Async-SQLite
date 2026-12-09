@@ -10,7 +10,7 @@
 // 4. Multithreaded Non-Blocking: High-concurrency load using callbacks.
 // 5. Future/Async API: Using std::future to interleave main thread work with database operations.
 
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <stdio.h>
 #include <sqlite3.h>
 #include <string>

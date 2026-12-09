@@ -25,7 +25,7 @@
 // ------------------------------------------------------------------------------------------------
 
 #include "sqlite3.h"
-#include "DelegateMQ.h" 
+#include "delegate-mq/DelegateMQ.h" 
 #include <future>
 #include <memory>
 #include <string>
