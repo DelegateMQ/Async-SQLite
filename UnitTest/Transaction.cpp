@@ -1,7 +1,7 @@
 // Unit tests for Async-SQLite Wrapper (Group 5: Transaction & Concurrency)
 
 #include "async_sqlite3.h"
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <iostream>
 #include <cstdio>
 #include <thread>

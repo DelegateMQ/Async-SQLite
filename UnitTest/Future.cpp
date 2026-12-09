@@ -1,7 +1,7 @@
 // Unit tests for Async-SQLite Wrapper (Group 10: Future/Async API)
 
 #include "async_sqlite3.h"
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <iostream>
 #include <string>
 #include <vector>

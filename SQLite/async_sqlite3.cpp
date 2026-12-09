@@ -4,7 +4,7 @@
 // David Lafreniere, Nov 2024
 
 #include "async_sqlite3.h"
-#include "DelegateMQ.h"
+#include "delegate-mq/DelegateMQ.h"
 #include <future>
 #include <memory>
 #include <tuple>

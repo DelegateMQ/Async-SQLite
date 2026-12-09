@@ -11,7 +11,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 # Project name and language (C or C++)
-project(Async-SQLite VERSION 1.2.0 LANGUAGES C CXX)
+project(Async-SQLite VERSION 1.3.0 LANGUAGES C CXX)
 
 # Set C++ standard
 set(CMAKE_CXX_STANDARD 17)
@@ -25,7 +25,7 @@ set(DMQ_SERIALIZE "DMQ_SERIALIZE_NONE")
 set(DMQ_TRANSPORT "DMQ_TRANSPORT_NONE")
 
 # DelegateMQ release to build against
-set(DMQ_GIT_TAG "v3.1.0" CACHE STRING "DelegateMQ release tag (or branch) to fetch")
+set(DMQ_GIT_TAG "v4.0.0" CACHE STRING "DelegateMQ release tag (or branch) to fetch")
 
 include(FetchContent)
 FetchContent_Declare(
