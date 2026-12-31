@@ -79,7 +79,7 @@ namespace async
             if constexpr (!std::is_void_v<RetType>)
             {
                 if (retVal.has_value()) {
-                    return std::any_cast<RetType>(retVal.value());
+                    return *retVal;
                 }
                 else {
                     if constexpr (std::is_same_v<RetType, int>) return SQLITE_BUSY;
